@@ -1,9 +1,15 @@
+// Hamburger menu navigation
 const menuToggle = document.querySelector('#menu-toggle');
-const nav = document.querySelector('nav');
+const nav = document.querySelector('#main-nav');
 
-menuToggle.addEventListener('click', () => {
-    nav.classList.toggle('active');
-});
+if(menuToggle && nav) {
+   menuToggle.addEventListener('click', () => {
+    const isExpanded = nav.classList.toggle('active');
+
+    menuToggle.setAttribute('aria-expanded', isExpanded);
+ });
+
+}
 
 // contact form validation
 const form = document.querySelector('#contact-form');
@@ -91,9 +97,6 @@ if (bookCover && openBook) {
 
     });
 }
-
-
-
 
 // Interactive Codenote Notebook
 const noteInput = document.querySelector('#note-input');
