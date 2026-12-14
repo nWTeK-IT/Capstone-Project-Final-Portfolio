@@ -70,8 +70,16 @@ if (githubInfo) {
 const bookCover = document.querySelector('#book-cover');
 const openBook = document.querySelector('#open-book');
 
-if (bookCover && openBook)
-     {
+if (bookCover && openBook) {
+
+   // Display the hompage without the book cover 
+   if (window.location.hash === '#home') {
+    bookCover.hidden = true;
+    
+   }
+    
+
+   
     openBook.addEventListener('click', () => {
        
         openBook.disabled = true;
