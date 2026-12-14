@@ -75,11 +75,20 @@ if (bookCover && openBook) {
    // Display the hompage without the book cover 
    if (window.location.hash === '#home') {
     bookCover.hidden = true;
-    
-   }
-    
 
-   
+   }
+
+   // Handle navaigation between the cover and homepage 
+   window.addEventListener('hashchange', () => {
+     if (window.location.hash === '#home') {
+         bookCover.hidden = true; 
+     } else {
+        bookCover.classicList.remove('opening');
+        bookCover.hidden = false;
+        openBook.disabled = false;
+     }
+   });
+
     openBook.addEventListener('click', () => {
        
         openBook.disabled = true;

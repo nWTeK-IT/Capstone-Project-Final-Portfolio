@@ -263,6 +263,11 @@ footer p {
     --book-radius: 8px;
 }
 
+/* Hide Book Cover When Page Is Open */
+#book-cover[hidden] {
+    display:none
+}
+
 /* Full screen Book Entrrance */
 #book-cover {
     position: fixed;
