@@ -83,7 +83,7 @@ if (bookCover && openBook) {
      if (window.location.hash === '#home') {
          bookCover.hidden = true; 
      } else {
-        bookCover.classicList.remove('opening');
+        bookCover.classList.remove('opening');
         bookCover.hidden = false;
         openBook.disabled = false;
      }
