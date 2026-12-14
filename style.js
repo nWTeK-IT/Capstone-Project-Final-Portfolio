@@ -70,7 +70,8 @@ if (githubInfo) {
 const bookCover = document.querySelector('#book-cover');
 const openBook = document.querySelector('#open-book');
 
-if (bookCover && openBook) {
+if (bookCover && openBook)
+     {
     openBook.addEventListener('click', () => {
        
         openBook.disabled = true;
