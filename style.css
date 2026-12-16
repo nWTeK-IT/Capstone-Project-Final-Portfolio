@@ -328,6 +328,8 @@ footer p {
     --book-ink: #292724;
     --book-ribbon: #751e2c;
     --book-radius: 8px;
+    --book-depth: clamp(24px, 5vh, 48px);
+    --book-spine-width: clamp(18px, 3vw, 48px);
 }
 
 /* Hide Book Cover When Page Is Open */
@@ -358,24 +360,33 @@ footer p {
 .book-spine {
     position: absolute;
     top: 4px;
-    bottom: 10px;
+    bottom: 5px;
     left: 4px;
-    width:14px;
+    width: calc(var(--book-spine-width) *2);
+
     background: linear-gradient(
         90deg,
-        #080808,
-        #252525,
-        #101010
+        #080808 0%,
+        #292929 15%,
+        #353535 25%,
+        #202020 45%,
+        #101010 80%
     );
-    border-radius: 8px 0 0 8px;
-    z-index: 5;
+
+    border-radius: var(--book-radius) 0 0 var(--book-radius);
+
+    box-shadow:
+        inset 2px 0 4px rgba(255, 255, 255, 0.012),
+        inset 0 -3px 6px rgba(0, 0, 0, 0.6);
+    
+    z-index: 3;
     pointer-events: none;
 }
 
 /* Continuous Leather Book Cover */
 #open-book {
     position: absolute;
-    inset: 4px 4px 10px 4px;
+    inset: 4px 4px var(--book-depth) 4px;
     z-index: 4;
     box-sizing: border-box;
 
@@ -457,7 +468,7 @@ footer p {
 /* Recessed Notebook Paper */
 .book-pages {
     position: absolute;
-    inset: 8px 8px 12px 12px;
+    inset: 8px 10px 10px calc(var(--book-spine-width) + 4px);
     background: repeating-linear-gradient(
       0deg,
       #b5afa3 0px,
