@@ -177,7 +177,8 @@ nav.active {
 .biography,
 .project-entries,
 #github-profile,
-.contact-section {
+.contact-section,
+.resource-section {
     max-width: 800px;
     margin: 30px auto;
     padding: 20px;
@@ -185,6 +186,25 @@ nav.active {
     border-left: 3px solid var(--book-ribbon);
     border-radius: 4px;
     line-height: 1.8;
+}
+
+/* Resource List Styling */
+.resource-list {
+    list-style-type: disc;
+    padding-left: 25px;
+}
+
+.resource-list li {
+    margin-bottom: 8px;
+}
+
+.resource-list a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.resource-list a:hover {
+    text-decoration-color: var(--book-ribbon) ;
 }
 
 /* Footer Styling */
@@ -199,6 +219,14 @@ footer {
 footer a {
     text-decoration:none;
     transition: color 0.2s ease;
+}
+
+/* Footer Link Separators */
+footer a + a::before {
+    content: "." / "";
+    display: inline-block;
+    margin: 0 12px;
+    color: var(--book-ink);
 }
 
 /* Footer Link Hover Effect */
