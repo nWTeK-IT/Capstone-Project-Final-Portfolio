@@ -1,4 +1,63 @@
 # The Codenote
+
+## Capstone Final Portfolio — December 16, 2026
+
+**Developer:** Jason Marsden  
+**Project:** The Codenote — Personal Portfolio Website  
+**Organization:** NW Tech  
+**Institution:** Campus.edu  
+**Course:** Web Development  
+**Status:** Final Capstone Portfolio  
+**Live Website:** https://nwtek-it.github.io/Capstone-Project-Final-Portfolio/
+
+### Project Overview
+
+The Codenote showcases my education, technical skills, projects, and development journey as an Information Technology student. Inspired by the Death Note notebook, it combines an interactive book entrance, notebook-style pages, custom typography, responsive layouts, and JavaScript functionality.
+
+### Final Capstone Requirements
+
+| Requirement | Implementation |
+| --- | --- |
+| Minimum of three completed pages | Five pages: Home, About, Projects, Contact, and Resources |
+| Responsive design | Developer-tested in browser DevTools at 320px and 1200px |
+| Accessibility | WAVE testing completed with zero errors reported by the developer |
+| DOM manipulation | Interactive notebook entries, hamburger navigation, and book opening |
+| Form validation | Required-field and email validation with visible error messages |
+| Keyboard accessibility | Interactive features manually tested using keyboard navigation |
+| File organization | Separate HTML, CSS, and JavaScript files, consistent naming, and a dedicated images directory |
+| Deployment | GitHub Pages; final live URL verification pending |
+
+### Final Portfolio Improvements
+
+- Corrected the notebook heading hierarchy while preserving custom typography.
+- Improved hamburger menu accessibility using ARIA attributes.
+- Distinguished book-cover navigation from homepage navigation.
+- Introduced notebook-style interior pages and punched-paper details.
+- Refined the leather book cover, binding, paper edges, and crimson bookmark.
+- Added a dedicated Resources page and expanded footer navigation.
+- Retained reduced-motion support for animated navigation.
+- Tested responsive layouts and keyboard interactions.
+
+### JavaScript Functionality
+
+The website includes interactive book opening, hamburger navigation, dynamic notebook entry creation and removal, real-time input styling, client-side contact form validation, GitHub API integration, and animated notebook page transitions.
+
+The contact form demonstrates front-end validation and does not currently transmit messages to a server.
+
+### Accessibility and Testing
+
+Responsive layouts and keyboard interactions were manually tested by the developer. WAVE accessibility testing reported zero errors. Intentional redundant navigation links are retained where they serve distinct purposes, including primary website navigation and sequential notebook navigation. Automated accessibility testing does not independently guarantee complete WCAG AA conformance; a comprehensive manual contrast audit remains pending.
+
+### Future Development
+
+Planned improvements include enhanced notebook cover realism, refined page-turn animations, performance optimization, optional sound effects and audio controls, improved code organization and maintainability, further accessibility testing, and development of a separate commercial platform for developers.
+
+### Development History
+
+The documentation below preserves the previous assignments, milestones, and development stages.
+
+---
+
 ## Capstone Draft Submission — December 6, 2026
 
 **Developer:** Jason Marsden  
