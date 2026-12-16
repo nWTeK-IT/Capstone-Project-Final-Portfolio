@@ -350,7 +350,7 @@ footer p {
     position: fixed;
     inset: 0;
     z-index: 1000;
-    background-color: var(--book-leather);
+    background-color: #080808
     overflow: hidden;
     transition: opacity 0.4s ease;
 }
@@ -394,17 +394,36 @@ footer p {
 /* Continuous Leather Book Cover */
 #open-book {
     position: absolute;
-    inset: 4px 4px var(--book-depth) 4px;
+    inset: 4px 4px var(--book-depth);
     z-index: 4;
     box-sizing: border-box;
 
     background:
-    repeating-linear-gradient(
-        45deg,
-        rgba(255, 255, 255, 0.025) 0px,
-        transparent 1px,
-        transparent 3px
-    ),
+        repeating-linear-gradient(
+           45deg,
+          #ffffff04 0px,
+          transparent 1px,
+          transparent 3px
+        ),
+        var(--book-leather-light);
+
+    color: white;
+    border: 0;
+
+    border-radius:
+        var(--book-radius)
+        var(--book-radius)
+        var(--book-radius)
+        0;
+    box-shadow: 
+        inset 0 1px 2px  #ffffff26,
+        inset -2px 0 4px #ffffff16;
+
+    cursor: pointer;
+    transform-origin: left center;
+    backface-visibility: hidden;
+    transition: transform 1s cubic-bezier(0.4, 0, 0.2, 1);
+
     repeating-linear-gradient(
         -45deg,
         rgba(0, 0, 0, 0.015) 0px,
