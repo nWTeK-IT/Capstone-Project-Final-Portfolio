@@ -402,10 +402,12 @@ footer p {
     );
 
     color: white;
-    border: 1px solid var(--book-edges);
+    border: 2px solid var(--book-edges);
     border-radius: var(--book-radius);
 
     box-shadow:
+        inset 0 0 0 2px var(--book-leather),
+        inset 0 0 0 3px var(--book-highlight)
         inset 0 0 8px #333333,
         inset 0 0 40px #080808;
 
@@ -447,7 +449,7 @@ footer p {
     position: absolute;
     inset: 4px 4px 5px 4px;
     background: var(--book-leather);
-    border: 1px solid var(--book-edges);
+    border: 2px solid var(--book-edges);
     border-radius: var(--book-radius);
     z-index: 1;
 }
