@@ -327,9 +327,17 @@ footer p {
     --book-paper: #eee9db;
     --book-ink: #292724;
     --book-ribbon: #751e2c;
-    --book-radius: 8px;
-    --book-depth: clamp(24px, 5vh, 48px);
-    --book-spine-width: clamp(18px, 3vw, 48px);
+    --book-radius: clamp(18px, 2vw ,30px);
+    --book-depth: clamp(30px, 5vh, 44px);
+    --book-spine-width: clamp(28px, 4vw, 60px);
+
+    --book-leather-light: linear-gradient(
+        90deg,
+        #080808,
+        #383838 12px,
+        #222222 23px,
+        #101010 var(var(--book-spine-width))
+    );
 }
 
 /* Hide Book Cover When Page Is Open */
