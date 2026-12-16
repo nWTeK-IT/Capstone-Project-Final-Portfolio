@@ -223,7 +223,7 @@ footer a {
 
 /* Footer Link Separators */
 footer a + a::before {
-    content: "." / "";
+    content: "·" / "";
     display: inline-block;
     margin: 0 12px;
     color: var(--book-ink);
