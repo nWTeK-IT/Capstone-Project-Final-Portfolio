@@ -419,36 +419,6 @@ footer p {
     transform-origin: left center;
     backface-visibility: hidden;
     transition: transform 1s cubic-bezier(0.4, 0, 0.2, 1);
-
-    repeating-linear-gradient(
-        -45deg,
-        rgba(0, 0, 0, 0.015) 0px,
-        transparent 1px,
-        transparent 4px
-    ),
-    linear-gradient(
-        90deg,
-        #080808 0%,
-        #252525 1%,
-        #151515 2%,
-        #101010 4%,
-        var(--book-leather) 8px
-    );
-
-    color: white;
-    border: 2px solid var(--book-edges);
-    border-radius: var(--book-radius);
-
-    box-shadow:
-        inset 0 0 0 2px var(--book-leather),
-        inset 0 0 0 3px var(--book-highlight)
-        inset 0 0 8px #333333,
-        inset 0 0 40px #080808;
-
-    cursor: pointer;
-    transform-origin: left center;
-    backface-visibility: hidden;
-    transition: transform 1s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 /* Front Cover Title */
