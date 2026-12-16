@@ -379,14 +379,26 @@ footer p {
     z-index: 4;
     box-sizing: border-box;
 
-    background: linear-gradient(
+    background:
+    repeating-linear-gradient(
+        45deg,
+        rgba(255, 255, 255, 0.025) 0px,
+        transparent 1px,
+        transparent 3px
+    ),
+    repeating-linear-gradient(
+        -45deg,
+        rgba(0, 0, 0, 0.015) 0px,
+        transparent 1px,
+        transparent 4px
+    ),
+    linear-gradient(
         90deg,
         #080808 0%,
         #252525 1%,
         #151515 2%,
         #101010 4%,
-        var(--book-leather) 8%
-
+        var(--book-leather) 8px
     );
 
     color: white;
