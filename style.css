@@ -366,29 +366,12 @@ footer p {
 
 /* Stationary Leather Spine */
 .book-spine {
-    position: absolute;
-    top: 4px;
-    bottom: 5px;
-    left: 4px;
-    width: calc(var(--book-spine-width) *2);
-
-    background: linear-gradient(
-        90deg,
-        #080808 0%,
-        #292929 15%,
-        #353535 25%,
-        #202020 45%,
-        #101010 80%
-    );
-
-    border-radius: var(--book-radius) 0 0 var(--book-radius);
-
-    box-shadow:
-        inset 2px 0 4px rgba(255, 255, 255, 0.012),
-        inset 0 -3px 6px rgba(0, 0, 0, 0.6);
-    
-    z-index: 3;
-    pointer-events: none;
+   display: none;
+   border-radius:
+       var(--book-radius)
+       var(--book-radius)
+       var(--book-radius)
+       0;
 }
 
 /* Continuous Leather Book Cover */
