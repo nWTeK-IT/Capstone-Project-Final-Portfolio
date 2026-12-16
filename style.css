@@ -336,7 +336,7 @@ footer p {
         #080808,
         #383838 12px,
         #222222 23px,
-        #101010 var(var(--book-spine-width))
+        #101010 var(--book-spine-width)
     );
 }
 
