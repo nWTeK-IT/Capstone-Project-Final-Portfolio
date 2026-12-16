@@ -50,6 +50,45 @@ body {
         font-family: 'EB Garamond', serif; 
 }
 
+/* Homepage Loose-Leaf Paper */
+body.loose-leaf {
+    position: relative;
+}
+
+/*Loose-Leaf Binder Holes */
+body.loose-leaf::before {
+    content: "";
+    position: absolute;
+    top: 0%;    
+    bottom: 0%;
+    left: 0%;
+    width: 40px;
+
+    background-image:
+        radial-gradient(
+            circle at 20px 12%,
+            var(--book-leather) 0 9px,
+            #635b4e 10px,
+            #c8beab 12px,
+            transparent 12px
+        ),
+        radial-gradient(
+            circle at 20px 50%,
+            var(--book-leather) 0 9px,
+            #635b4e 10px,
+            #c8beab 12px,
+            transparent 12px
+        ),
+        radial-gradient(
+            circle at 20px 88%,
+            var(--book-leather) 0 9px,
+            #635b4e 10px,
+            #c8beab 12px,
+            transparent 12px
+        );
+    pointer-events: none;  
+}
+
 /* Main content area */
 main {
     background-color: transparent;
